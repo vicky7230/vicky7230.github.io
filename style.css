@@ -213,6 +213,7 @@ a { color: inherit; text-decoration: none; }
 .badge-sm { margin-left: 8px; padding: 2px 8px; font-size: 10px; margin-bottom: 10px;}
 .exp-body h3 { font-size: 20px; margin-bottom: 15px;}
 .exp-sub { color: var(--accent); font-size: 13px; margin: 4px 0 10px; }
+.company-name { color: var(--accent); font-weight: 700; }
 .exp-body p { color: var(--text-dim); font-size: 14px; line-height: 1.5; margin: 0; margin-bottom: 20px;}
 
 /* ---------- Contact ---------- */
