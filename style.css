@@ -285,6 +285,7 @@ html[dir="rtl"] .contact-form textarea::placeholder {
 
 @media (max-width: 560px) {
   .focus-grid, .case-grid { grid-template-columns: 1fr; }
+  .blog-grid { grid-template-columns: 1fr; }
   .section-intro h2, .projects h2, .case-studies h2 { font-size: 32px; }
   .hero-proof { grid-template-columns: 1fr; }
   .hero-proof article + article { border-left: 0; border-top: 1px solid var(--border); }
@@ -385,6 +386,15 @@ html[dir="rtl"] .badge-sm {
 #open-source > h2 { grid-column: 1 / -1; }
 #projects .project-card { grid-template-columns: 240px 1fr; }
 #projects .project-media { min-height: 180px; }
+.blogs { padding: 80px 24px; }
+.blogs h2 { font-size: 40px; margin-bottom: 40px; }
+.blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.blog-card { display: flex; flex-direction: column; min-height: 220px; padding: 22px; border: 2px solid var(--accent); }
+.blog-meta { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 22px; color: var(--text-dim); font-size: 12px; }
+.blog-card h3 { font-size: 19px; line-height: 1.25; margin-bottom: 12px; }
+.blog-card p { color: var(--text-dim); font-size: 13px; line-height: 1.5; margin: 0 0 20px; }
+.blog-card a { color: var(--accent); font-size: 13px; margin-top: auto; }
+.blog-profile-link { display: inline-block; margin-top: 28px; color: var(--accent); font-size: 13px; }
 .case-studies .section-intro { margin-bottom: 24px; }
 .case-card { padding: 20px; }
 .case-card h3 { margin: 22px 0; }
@@ -396,4 +406,5 @@ html[dir="rtl"] .badge-sm {
 @media (max-width: 860px) {
   #projects .project-card { grid-template-columns: 1fr; }
   #open-source { grid-template-columns: 1fr; }
+  .blog-grid { grid-template-columns: 1fr 1fr; }
 }
