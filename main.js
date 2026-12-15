@@ -26,21 +26,6 @@ function updateTehranClock() {
 }
 updateTehranClock();
 setInterval(updateTehranClock, 1000);
-// ---------- Theme toggle (persisted) ----------
-const themeToggle = document.getElementById("themeToggle") || { textContent: "" };
-function applyTheme(theme) {
-  document.documentElement.setAttribute("data-theme", theme);
-  themeToggle.textContent = theme === "dark" ? "☀" : "☾";
-  localStorage.setItem("theme", theme);
-}
-applyTheme(localStorage.getItem("theme") || "dark");
-if (themeToggle?.addEventListener) {
-  themeToggle.addEventListener("click", () => {
-    const current = document.documentElement.getAttribute("data-theme");
-    applyTheme(current === "dark" ? "light" : "dark");
-  });
-}
-
 // ---------- Responsive navigation ----------
 const menuToggle = document.getElementById("menuToggle");
 const siteNav = document.getElementById("siteNav");
